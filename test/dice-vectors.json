@@ -1,0 +1,118 @@
+{
+ "source": "provably-fair-algorithm vectors/vectors.json",
+ "scheme": "HMAC-SHA256(key = server seed, message = clientSeed:nonce:cursor), 4 bytes big-endian per number, float = n / 2^32",
+ "bets": [
+  {
+   "serverSeed": "algorithm-reference-server-seed",
+   "clientSeed": "algorithm-reference-client-seed",
+   "nonce": 0,
+   "firstUint32": 585953479,
+   "dice": "13.64"
+  },
+  {
+   "serverSeed": "algorithm-reference-server-seed",
+   "clientSeed": "algorithm-reference-client-seed",
+   "nonce": 1,
+   "firstUint32": 1990524110,
+   "dice": "46.35"
+  },
+  {
+   "serverSeed": "algorithm-reference-server-seed",
+   "clientSeed": "algorithm-reference-client-seed",
+   "nonce": 2,
+   "firstUint32": 123021488,
+   "dice": "2.86"
+  },
+  {
+   "serverSeed": "algorithm-reference-server-seed",
+   "clientSeed": "algorithm-reference-client-seed",
+   "nonce": 99,
+   "firstUint32": 3759510593,
+   "dice": "87.54"
+  },
+  {
+   "serverSeed": "demo-verifier-server-seed",
+   "clientSeed": "demo-verifier-client-seed",
+   "nonce": 0,
+   "firstUint32": 371352137,
+   "dice": "8.64"
+  },
+  {
+   "serverSeed": "demo-verifier-server-seed",
+   "clientSeed": "demo-verifier-client-seed",
+   "nonce": 1,
+   "firstUint32": 2885357083,
+   "dice": "67.18"
+  },
+  {
+   "serverSeed": "demo-verifier-server-seed",
+   "clientSeed": "demo-verifier-client-seed",
+   "nonce": 2,
+   "firstUint32": 3660131198,
+   "dice": "85.22"
+  },
+  {
+   "serverSeed": "demo-verifier-server-seed",
+   "clientSeed": "demo-verifier-client-seed",
+   "nonce": 99,
+   "firstUint32": 4067451059,
+   "dice": "94.71"
+  },
+  {
+   "serverSeed": "demo-games-server-seed",
+   "clientSeed": "demo-games-client-seed",
+   "nonce": 0,
+   "firstUint32": 161391279,
+   "dice": "3.75"
+  },
+  {
+   "serverSeed": "demo-games-server-seed",
+   "clientSeed": "demo-games-client-seed",
+   "nonce": 1,
+   "firstUint32": 986700382,
+   "dice": "22.97"
+  },
+  {
+   "serverSeed": "demo-games-server-seed",
+   "clientSeed": "demo-games-client-seed",
+   "nonce": 2,
+   "firstUint32": 1729036657,
+   "dice": "40.26"
+  },
+  {
+   "serverSeed": "demo-games-server-seed",
+   "clientSeed": "demo-games-client-seed",
+   "nonce": 99,
+   "firstUint32": 3638880295,
+   "dice": "84.73"
+  },
+  {
+   "serverSeed": "4f1c0a9e3b7d52c86e0f9a1b2c3d4e5f",
+   "clientSeed": "my lucky client seed",
+   "nonce": 0,
+   "firstUint32": 2064374625,
+   "dice": "48.06"
+  },
+  {
+   "serverSeed": "4f1c0a9e3b7d52c86e0f9a1b2c3d4e5f",
+   "clientSeed": "my lucky client seed",
+   "nonce": 1,
+   "firstUint32": 2917068394,
+   "dice": "67.92"
+  },
+  {
+   "serverSeed": "4f1c0a9e3b7d52c86e0f9a1b2c3d4e5f",
+   "clientSeed": "my lucky client seed",
+   "nonce": 2,
+   "firstUint32": 1631839826,
+   "dice": "37.99"
+  },
+  {
+   "serverSeed": "4f1c0a9e3b7d52c86e0f9a1b2c3d4e5f",
+   "clientSeed": "my lucky client seed",
+   "nonce": 99,
+   "firstUint32": 461397940,
+   "dice": "10.74"
+  }
+ ]
+}

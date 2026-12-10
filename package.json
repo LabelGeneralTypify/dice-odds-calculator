@@ -1,0 +1,14 @@
+{
+  "name": "dice-odds-calculator",
+  "version": "1.0.0",
+  "description": "Dice odds calculator: exact probabilities for any number of dice and target, plus crypto dice win chance.",
+  "type": "module",
+  "main": "dice-odds.js",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "examples": "node examples/examples.js"
+  }
+}
